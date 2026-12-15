@@ -1,0 +1,10 @@
+{
+  "name": "Aurora — IA pessoal",
+  "short_name": "Aurora",
+  "description": "Sua inteligência artificial pessoal, privada e híbrida.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d151f",
+  "theme_color": "#101b27"
+}
