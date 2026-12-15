@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b27">
+  <meta name="description" content="Aurora — sua inteligência artificial pessoal, privada e híbrida.">
+  <title>Aurora — sua IA pessoal</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><strong>Aurora</strong><span>INTELIGÊNCIA PESSOAL</span></div></div>
+      <div class="side-label">ESPAÇO</div>
+      <button class="nav-button active" data-view="chat"><span>◉</span> Conversa</button>
+      <button class="nav-button" data-view="memory"><span>▤</span> Memória local</button>
+      <div class="sidebar-bottom">
+        <div class="privacy-card"><span class="privacy-dot"></span><div><strong>Modo local</strong><small>Seus dados ficam neste navegador.</small></div></div>
+        <span class="version">AURORA · PROTÓTIPO 0.1</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✦ Aurora</div><div class="status"><span class="status-dot"></span> Núcleo local ativo</div><button id="exportButton" class="icon-button" title="Exportar meus dados" aria-label="Exportar meus dados">↓</button></header>
+
+      <section id="chatView" class="view">
+        <div class="welcome"><div class="orb">✦</div><p class="eyebrow">UM ESPAÇO SÓ SEU</p><h1>Olá. Vamos começar<br><em>com uma ideia de cada vez.</em></h1><p class="intro">Este é o primeiro espaço da Aurora. Você já pode registrar pensamentos e testar a interface. A conexão com um modelo de IA virá em uma próxima etapa.</p></div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="chatForm" class="composer"><textarea id="messageInput" rows="1" placeholder="Escreva uma ideia, uma pergunta ou algo para guardar..." aria-label="Sua mensagem"></textarea><button type="submit" aria-label="Enviar mensagem">↑</button></form>
+        <p class="composer-note">Protótipo local · ainda sem modelo de IA conectado</p>
+      </section>
+
+      <section id="memoryView" class="view hidden">
+        <div class="page-heading"><p class="eyebrow">SEU ESPAÇO PRIVADO</p><h1>Memória <em>local</em></h1><p class="intro">Aqui ficam os registros que você escolher guardar neste navegador. Nada é enviado para um servidor por esta versão.</p></div>
+        <form id="memoryForm" class="memory-form"><input id="memoryInput" maxlength="500" placeholder="Escreva algo que deseja guardar..." aria-label="Nova memória"><button type="submit">Guardar</button></form>
+        <div id="memoryList" class="memory-list"></div>
+        <div class="memory-footer"><span>Os registros ficam no armazenamento deste navegador.</span><button id="clearButton" class="text-button">Apagar todos os dados locais</button></div>
+      </section>
+      <footer class="footer">Construída passo a passo, com privacidade e controle. <span>✦</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
