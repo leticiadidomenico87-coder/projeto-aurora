@@ -49,9 +49,17 @@ Desenvolvimento e primeiros testes serão feitos em um Xiaomi POCO X6 Pro, com 1
 - [Roteiro de desenvolvimento](docs/ROADMAP.md)
 - [Decisões do projeto](docs/DECISIONS.md)
 
+## Protótipo local
+
+A primeira interface está em `app/`. Ela permite registrar mensagens e memórias no armazenamento local do navegador, apagar memórias individualmente, exportar os dados em JSON e limpar os dados locais.
+
+Para testar, abra `app/index.html` em um navegador. Alguns recursos de instalação como aplicativo dependem de hospedagem HTTPS; o protótipo básico não exige servidor próprio.
+
+**Limite importante:** esta versão ainda não possui um modelo de IA conectado. As respostas exibidas são avisos fixos do protótipo, não respostas geradas por inteligência artificial. Os dados ficam no armazenamento do navegador e podem ser perdidos se os dados do site forem apagados; use a exportação para manter uma cópia.
+
 ## Estado atual
 
-**Fase:** fundação e documentação.  
-**Versão:** 0.1 — planejamento técnico inicial.
+**Fase:** protótipo de interface e memória local.  
+**Versão:** 0.1 — primeira base funcional.
 
 Aurora é um projeto experimental. Recursos descritos como objetivos ainda não estão implementados.
