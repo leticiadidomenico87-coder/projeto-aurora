@@ -1,0 +1,40 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Dados locais e bancos
+*.db
+*.sqlite
+*.sqlite3
+data/local/
+storage/
+
+# Dependências e caches
+node_modules/
+.pnpm-store/
+.cache/
+.tmp/
+temp/
+
+# Builds e artefatos
+dist/
+build/
+coverage/
+*.log
+
+# Modelos locais (não versionar pesos grandes)
+models/
+*.gguf
+*.onnx
+*.safetensors
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
