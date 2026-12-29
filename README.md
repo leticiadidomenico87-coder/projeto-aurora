@@ -63,3 +63,4 @@ Para testar, abra `app/index.html` em um navegador. Alguns recursos de instalaç
 **Versão:** 0.1 — primeira base funcional.
 
 Aurora é um projeto experimental. Recursos descritos como objetivos ainda não estão implementados.
+
